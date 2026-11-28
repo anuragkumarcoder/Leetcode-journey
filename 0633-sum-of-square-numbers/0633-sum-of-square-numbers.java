@@ -1,18 +1,16 @@
 class Solution {
     public boolean judgeSquareSum(int c) {
-        long l=0;
-        long r=(long)Math.sqrt(c);
-        while(r>=l){
-            long sum=l*l + r*r;
-            if(sum==c){
-                return true;
-            }else if(sum>c){
-                r--;
+        long x=(long)Math.sqrt(c);
+        long y=0;
+        while(x>=y){
+            long z=(x*x)+(y*y);
+            if(z==c) return true;
+            else if(z>c){
+                x--;
             }else{
-                l++;
+                y++;
             }
         }
         return false;
-
     }
 }
