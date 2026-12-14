@@ -13,6 +13,7 @@
 | [0045-jump-game-ii](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0079-word-search) |
@@ -250,6 +251,7 @@
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0049-group-anagrams) |
 | [0164-maximum-gap](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0179-largest-number) |
 | [0295-find-median-from-data-stream](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0295-find-median-from-data-stream) |
@@ -352,6 +354,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0079-word-search) |
 | [0179-largest-number](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0179-largest-number) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -586,6 +589,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0049-group-anagrams) |
 | [0133-clone-graph](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0138-copy-list-with-random-pointer) |
 | [0398-random-pick-index](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0398-random-pick-index) |
