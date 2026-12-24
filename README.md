@@ -474,6 +474,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0396-rotate-function) |
 | [0398-random-pick-index](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0398-random-pick-index) |
 | [0412-fizz-buzz](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0412-fizz-buzz) |
@@ -1002,4 +1003,8 @@
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0686-repeated-string-match) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
