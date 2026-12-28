@@ -169,6 +169,7 @@
 | [3895-count-digit-appearances](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3895-count-digit-appearances) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3903-smallest-stable-index-i](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Queue
 |  |
 | ------- |
@@ -797,6 +798,7 @@
 | [3355-zero-array-transformation-i](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3355-zero-array-transformation-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Stack
 |  |
 | ------- |
