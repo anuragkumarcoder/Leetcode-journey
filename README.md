@@ -898,6 +898,7 @@
 | [0133-clone-graph](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0133-clone-graph) |
 | [0797-all-paths-from-source-to-target](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0797-all-paths-from-source-to-target) |
 | [0997-find-the-town-judge](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/0997-find-the-town-judge) |
+| [1791-find-center-of-star-graph](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3310-remove-methods-from-project) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/anuragkumarcoder/Leetcode-journey/tree/master/3898-find-the-degree-of-each-vertex) |
